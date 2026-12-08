@@ -10,7 +10,7 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible (ex. : les étudiants en design graphique qui retouchent des photos sur leur ordinateur) : les adolescents qui aime le mystère
+Nommer le public cible (ex. : les étudiants en design graphique qui retouchent des photos sur leur ordinateur) : 14-19 ans
 
 Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
