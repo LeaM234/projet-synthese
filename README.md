@@ -12,7 +12,7 @@ Phrase choc : ...
 
 Nommer le public cible (ex. : les étudiants en design graphique qui retouchent des photos sur leur ordinateur) : les adolescents qui aime le mystère
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
 ### La concurrence
 
