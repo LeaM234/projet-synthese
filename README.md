@@ -3,14 +3,14 @@
 
 Phrase choc : ...
 
-- Type de projet : logiciel ou application web
-- Auteur : ...
+- Type de projet : application web avec ARG
+- Auteur : Léa Martel
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les étudiants en design graphique qui retouchent des photos sur leur ordinateur) : ...
+Nommer le public cible (ex. : les étudiants en design graphique qui retouchent des photos sur leur ordinateur) : les adolescents qui aime le mystère
 
 Ce qui est important pour ce public : ...
 
