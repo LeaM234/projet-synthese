@@ -45,7 +45,7 @@ Ce qui est important pour ce public : Avoir du mystère et des énigmes
 - **La hiérarchie visuelle** : Dernière observation détectée: bouton pour examiner le dossier, plus grande taille et contraste, positionner dans le haut de la page d'accueil
 - **Le design simple et constant** (quels éléments restent identiques partout : boutons, couleurs, polices ?) : Fond bleu foncé, texte blanc et gris clairs, aspect site d'enquête officiel
 - **Le contenu** (quels textes et images, et d'où viennent-ils ?) : ...
-- **La performance** (qu'est-ce qui pourrait ralentir l'application, et comment l'éviter ?) : ...
+- **La performance** (qu'est-ce qui pourrait ralentir l'application, et comment l'éviter ?) : Images et contenus (cartes, vidéos, etc) trop lourds, charger la version complète quand l'utilisateur clique dessus
 - **La sécurité et la vie privée** (quels renseignements personnels collectez-vous, et pourquoi en avez-vous besoin ?) : ...
 
 ### En quoi le concept répond aux attentes du public
@@ -56,8 +56,8 @@ Il y a une histoire mystérieuse et des énigmes à résoudre.
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Recherche scientifique, centre de controle spatial
+    - Quel est le lien avec le projet? Sembler être un vrai site officiel et concorder avec l'enquête et l'espace (O.V.N.I. balises, constellations, etc)
 - Typographies (au moins 2 graisses) : Montserrat (titres), Inter (texte)
     - Quel est le lien avec le projet? Site officiel, donc police simple et standard
 - Ton et ambiance : ...
