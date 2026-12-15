@@ -127,10 +127,11 @@ Insérez l'image ici (ordinateur)
 
 - Ce qui rend le projet innovant : Le joueur se fait sa propre idée, l'origine de l'Anomalie 25 étant jamais révélée mot pour mot, au lieu de recevoir/trouver des réponses.
 - Ce qui le distingue de la concurrence : Le joueur participe activement à la recherche et est au cœur de l'enquête. 
-- Pourquoi il pourrait attirer des contributeurs : Le concept est un mystère principal qui se découvre peu à peu et envoie sur des pistes, ce qui permet au joueurs d'élaborer leurs propres théories, ainsi des énigmes et une histoire qui permet de faire progresser le joueur. Ce projet permet au joueur d'utiliser sa créativité en plus de sa logique pour résoudre les énigmes.
+- Pourquoi il pourrait attirer des contributeurs : Le concept est un mystère principal qui se découvre peu à peu et envoie sur des pistes, ce qui permet au joueurs d'élaborer leurs propres théories, ainsi que des énigmes et une histoire qui permet de faire progresser le joueur. Ce projet permet au joueur d'utiliser sa créativité en plus de sa logique pour résoudre les énigmes.
 
 ## 8. Sources et crédits
 
+### Images du moodboard
 - « Vue satellite de la Terre », par PixaBay, [Source](https://pixabay.com/fr/photos/monde-carte-image-satellite-140304/), [Licence](https://pixabay.com/fr/photos/monde-carte-image-satellite-140304/)
 - « Ciel nocturne étoilé », par Enrique, [Source](https://pixabay.com/fr/photos/paysage-mer-la-glace-darling-8336497/), [Licence](https://pixabay.com/service/license-summary/)
 - « Un astronaute étudie un plan technique », par Vilius Kukanauskas, [Source](https://pixabay.com/fr/illustrations/ai-g%C3%A9n%C3%A9r%C3%A9-astronaute-espace-8897422/), [Licence](https://pixabay.com/service/license-summary/)
@@ -138,4 +139,4 @@ Insérez l'image ici (ordinateur)
 - « Salle de contrôle futuriste », par Leo, [Source]([lien](https://pixabay.com/fr/illustrations/bureau-table-technologie-ordinateur-8792354/)), [Licence](https://pixabay.com/service/license-summary/)
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : aucun
