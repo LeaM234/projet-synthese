@@ -86,32 +86,32 @@ Insérez l'image ici (ordinateur)
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Design et interface
+- Tâche : Programmation
+- Tâche : tests durant le développement
 - Intervenants : Développeur web
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Site web fonctionnel
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Tests utilisateurs et correction des bogues
+- Tâche : Optimisation
+- Tâche : Mise enligne
 - Intervenants : testeurs
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Version finale du site web testée
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Maintenance et mises à jour de sécurité
+- Tâche : Soutien aux utilisateurs
+- Tâche : Analyse des statistiques d'utilisation
 - Intervenants : responsable des opérations
-- Livrable (ou mesure de succès) : ...
+- Livrable (ou mesure de succès) : Site disponible et fonctionnel pour les utilisateurs
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Les joueurs ne comprennent pas où commencer (solution : Mettre en évidence un dossier/incident actif dès l'accuei)
+- Risque 2 : Les utilisateurs découvrent trop vite le lien avec le Père Noel (solution : Avoir plusieurs interprétations possibles au fil de l'histoire et garder les indices plus évidents plus tard et plus espacés)
 
 ## 6. Le plan de financement
 
