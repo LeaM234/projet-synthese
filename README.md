@@ -66,7 +66,7 @@ Il y a une histoire mystérieuse axée sur l'espace (O.V.N.I, balises spatiales,
 
 - Schéma de navigation :
 
-![Navigation]()
+![Navigation](navigation.drawio.png)
 
 - Écran principal :
 
