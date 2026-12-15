@@ -131,5 +131,11 @@ Insérez l'image ici (ordinateur)
 
 ## 8. Sources et crédits
 
+- « Vue satellite de la Terre », par PixaBay, [Source](https://pixabay.com/fr/photos/monde-carte-image-satellite-140304/), [Licence](https://pixabay.com/fr/photos/monde-carte-image-satellite-140304/)
+- « Ciel nocturne étoilé », par Enrique, [Source](https://pixabay.com/fr/photos/paysage-mer-la-glace-darling-8336497/), [Licence](https://pixabay.com/service/license-summary/)
+- « Un astronaute étudie un plan technique », par Vilius Kukanauskas, [Source](https://pixabay.com/fr/illustrations/ai-g%C3%A9n%C3%A9r%C3%A9-astronaute-espace-8897422/), [Licence](https://pixabay.com/service/license-summary/)
+- « Vaisseau spatial orbital », par WikiImages, [Source](https://pixabay.com/fr/photos/satellite-vaisseau-spatial-espace-67718/), [Licence](https://pixabay.com/service/license-summary/)
+- « Salle de contrôle futuriste », par Leo, [Source]([lien](https://pixabay.com/fr/illustrations/bureau-table-technologie-ordinateur-8792354/)), [Licence](https://pixabay.com/service/license-summary/)
+
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...
