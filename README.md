@@ -66,13 +66,13 @@ Il y a une histoire mystérieuse axée sur l'espace (O.V.N.I, balises spatiales,
 
 - Schéma de navigation :
 
-Insérez l'image ici
+![Navigation]()
 
 - Écran principal :
 
 Insérez l'image ici (téléphone)
 
-Insérez l'image ici (ordinateur)
+![Ordinateur]()
 
 ## 5. Le plan de développement
 
