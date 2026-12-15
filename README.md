@@ -23,7 +23,7 @@ Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
 ## 2. Le concept
 
-- Description : Depuis 1950, plusieurs pays ont détecté un O.V.N.I (objet volant non identifié) surnommé L'anomalie 25, qui réapparait une fois par an en faisant le tour compplet de la Terre.
+- Description : Depuis 1950, plusieurs pays ont détecté un O.V.N.I (objet volant non identifié) surnommé L'anomalie 25, qui réapparait une fois par an en faisant le tour complet de la Terre. Les joueurs découvriront au fil de l'histoire que c'est lié au Père Noel et au Pôle Nord, sans jamais être écrit spécifiquement. 
 - Proposition de valeur (pourquoi mieux que la façon de faire actuelle) : Le joueur participe à une enquête et forme sa propre théorie (fait les liens, ils ne sont pas expliqués), plutot que simplement résoudre une suite d'énigmes.
 - Fonctionnalités principales (au moins 3) : 
     - Consultation d'archives et preuves (enregistrements radar, photographies, documents scientifiques) et 8 balises avec chacun leur mystère
@@ -50,17 +50,17 @@ Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
 ### En quoi le concept répond aux attentes du public
 
-Il y a une histoire mystérieuse et des énigmes à résoudre.
+Il y a une histoire mystérieuse axée sur l'espace (O.V.N.I, balises spatiales, etc) et des énigmes à résoudre.
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+Insérez l'image ici 5img inspiration visuelle
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Recherche scientifique, centre de controle spatial
     - Quel est le lien avec le projet? Sembler être un vrai site officiel et concorder avec l'enquête et l'espace (O.V.N.I. balises, constellations, etc)
 - Typographies (au moins 2 graisses) : Montserrat (titres), Inter (texte)
     - Quel est le lien avec le projet? Site officiel, donc police simple et standard
-- Ton et ambiance : ...
+- Ton et ambiance : Ton sérieux et ambiance mystérieuse, nordique (pole nord et pere noel)
 
 ## 4. La maquette
 
@@ -78,18 +78,18 @@ Insérez l'image ici (ordinateur)
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Faire le récit utilisateur
+- Tâche : Faire l'arborescence et les maquettes
+- Tâche : Choix des technologies et plannification
+- Intervenants : Concepteurs, designers UX et UI
+- Livrable de fin de phase : Document de conception complet du projet
 
 ### Production
 
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : Développeur web
 - Livrable de fin de phase : ...
 
 ### Postproduction
@@ -97,7 +97,7 @@ Insérez l'image ici (ordinateur)
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : testeurs
 - Livrable de fin de phase : ...
 
 ### Opération
@@ -105,7 +105,7 @@ Insérez l'image ici (ordinateur)
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : responsable des opérations
 - Livrable (ou mesure de succès) : ...
 
 ### Les risques
