@@ -72,7 +72,7 @@ Il y a une histoire mystérieuse axée sur l'espace (O.V.N.I, balises spatiales,
 
 Insérez l'image ici (téléphone)
 
-![Ordinateur]()
+![Ordinateur](ecran_principal.drawio.png)
 
 ## 5. Le plan de développement
 
