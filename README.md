@@ -1,7 +1,7 @@
 # projet-synthese
-# Nom de l'application
+# L'anomalie 25
 
-Phrase choc : ...
+Phrase choc : Depuis 70 ans, un O.V.N.I réapparait chaque année autour du monde entier. 
 
 - Type de projet : application web avec ARG
 - Auteur : Léa Martel
@@ -10,7 +10,7 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible : 14-19 ans
+Nommer le public cible : 14-19 ans ayant un intérêt pour l'espace
 
 Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
@@ -18,19 +18,19 @@ Ce qui est important pour ce public : Avoir du mystère et des énigmes
 
 | Application concurrente | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Jocker ARG | Site présenté comme un vrai site de Gotham | Un nouveau joueur se perds | Histoire sur une découverte et non un évenement |
+| InGen Locker ARG | Exploration guidée | Plus de décor que de découverte ou actions | Participe à la recherche et non consulte des archives pour trouver le résultat |
 
 ## 2. Le concept
 
-- Description : ...
-- Proposition de valeur (pourquoi mieux que la façon de faire actuelle) : ...
+- Description : Depuis 1950, plusieurs pays ont détecté un O.V.N.I (objet volant non identifié) surnommé L'anomalie 25, qui réapparait une fois par an en faisant le tour compplet de la Terre.
+- Proposition de valeur (pourquoi mieux que la façon de faire actuelle) : Le joueur participe à une enquête et forme sa propre théorie (fait les liens, ils ne sont pas expliqués), plutot que simplement résoudre une suite d'énigmes.
 - Fonctionnalités principales (au moins 3) : 
-    - ...
-    - ...
-    - ...
+    - Consultation d'archives et preuves (enregistrements radar, photographies, documents scientifiques) et 8 balises avec chacun leur mystère
+    - Résolution d'énigmes (codes, coordonnés, etc)
+    - Chronologie de L'Anomalie 25 (outil d'enquête)
 - Fonctionnalités secondaires (au moins 1) : 
-    - ...
+    - Carnet de note pour enregistrer ses théories et organiser son enquête
 
 ### Les éléments importants appliqués au projet
 
@@ -40,17 +40,17 @@ Ce qui est important pour ce public : Avoir du mystère et des énigmes
     - Tâche principale de l'utilisateur : ...
     - Étapes pour l'accomplir (le moins possible) : ...
     - Comment la tester avec de vrais utilisateurs : ...
-- **La navigation** (quels sont les menus ou onglets principaux ? comment revenir en arrière ?) : ...
-- **L'accessibilité** (quelles mesures concrètes : contraste, texte alternatif, navigation au clavier ?) : ...
-- **La hiérarchie visuelle** (quelle est l'action la plus importante de l'écran principal, et comment la faites-vous ressortir ?) : ...
-- **Le design simple et constant** (quels éléments restent identiques partout : boutons, couleurs, polices ?) : ...
+- **La navigation** : C'est une page web avec plusieurs onglets: Dossier A25 (accueil), Archives, Chronologie, Balises. Revenir en arrière avec l'onglet ou un bouton retour si plus profond
+- **L'accessibilité** : contraste suffisant, texte alternatif pour images et vidéos, navigation au clavier
+- **La hiérarchie visuelle** : Dernière observation détectée: bouton pour examiner le dossier, plus grande taille et contraste, positionner dans le haut de la page d'accueil
+- **Le design simple et constant** (quels éléments restent identiques partout : boutons, couleurs, polices ?) : Fond bleu foncé, texte blanc et gris clairs, aspect site d'enquête officiel
 - **Le contenu** (quels textes et images, et d'où viennent-ils ?) : ...
 - **La performance** (qu'est-ce qui pourrait ralentir l'application, et comment l'éviter ?) : ...
 - **La sécurité et la vie privée** (quels renseignements personnels collectez-vous, et pourquoi en avez-vous besoin ?) : ...
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Il y a une histoire mystérieuse et des énigmes à résoudre.
 
 ## 3. La direction artistique (moodboard)
 
@@ -58,8 +58,8 @@ Insérez l'image ici
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses) : ... (titres), ... (texte)
-    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses) : Montserrat (titres), Inter (texte)
+    - Quel est le lien avec le projet? Site officiel, donc police simple et standard
 - Ton et ambiance : ...
 
 ## 4. La maquette
