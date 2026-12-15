@@ -54,7 +54,7 @@ Il y a une histoire mystérieuse axée sur l'espace (O.V.N.I, balises spatiales,
 
 ## 3. La direction artistique (moodboard)
 
-![Moodboard](n)
+![Moodboard](moodboard.png)
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Recherche scientifique, centre de controle spatial
     - Quel est le lien avec le projet? Sembler être un vrai site officiel et concorder avec l'enquête et l'espace (O.V.N.I. balises, constellations, etc)
