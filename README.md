@@ -117,17 +117,17 @@ Insérez l'image ici (ordinateur)
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Remerciements dans les crédits et fonds d'écrans sur le thème de L'anomalie 25 |
+| 2 | Déblocage d'une balise secrète contenant du contenu bonus |
+| 3 | Accès avant sa sortie officielle |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : la publicité sur les medias sociaux (pourquoi elle rejoint le public cible : les 14-19 passent beaucoup de temps sur les réseaux et l'algorithme devrait aider a faire voir le jeu par l'auditoire le plus interessé par le thème)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Le joueur se fait sa propre idée, l'origine de l'Anomalie 25 étant jamais révélée mot pour mot, au lieu de recevoir/trouver des réponses.
+- Ce qui le distingue de la concurrence : Le joueur participe activement à la recherche et est au cœur de l'enquête. 
+- Pourquoi il pourrait attirer des contributeurs : Le concept est un mystère principal qui se découvre peu à peu et envoie sur des pistes, ce qui permet au joueurs d'élaborer leurs propres théories, ainsi des énigmes et une histoire qui permet de faire progresser le joueur. Ce projet permet au joueur d'utiliser sa créativité en plus de sa logique pour résoudre les énigmes.
 
 ## 8. Sources et crédits
 
