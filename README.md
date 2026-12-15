@@ -1,7 +1,7 @@
 # projet-synthese
 # L'anomalie 25
 
-Phrase choc : Depuis 70 ans, un O.V.N.I réapparait chaque année autour du monde entier. 
+Phrase choc : Depuis 70 ans, un O.V.N.I réapparait une fois par an autour du monde entier. Personne n'a n'a réussi à éclaircir ce mystère.
 
 - Type de projet : application web avec ARG
 - Auteur : Léa Martel
